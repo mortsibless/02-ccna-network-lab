@@ -87,7 +87,7 @@ Step 6 → Log review (show logging, debug ip packet)
 
 ## 📸 Screenshots
 
-> _Packet Tracer topology diagrams and CLI output screenshots will be added here._
+> _Packet Tracer topology diagrams and CLI output screenshots 
 
 ---
 
